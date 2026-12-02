@@ -28,7 +28,7 @@ I now teach at the Faculty of Humanities, University of the Thai Chamber of Comm
 
 ## 🔬 Selected Projects
 
-- **In preparation** — *Passive voice and agency in media discourse on the Russo-Ukrainian War* — journal article developed from my M.A. thesis
+- **Under review** — *Passive voice and agency in media discourse on the Russo-Ukrainian War* — journal article under review, developed from my M.A. thesis
 - **Nov 2026** — *A Corpus-Based Analysis of Thai LGBTQ+ Colloquials through Construction Grammar* — oral presentation, ICSAS 2026, National Chengchi University, Taipei, 15 Nov 2026 · [book of abstracts](https://sites.google.com/view/icsas2026/program/book-of-abstracts) · [slides](https://drive.google.com/file/d/15x8ZE75QPCyFqyoHqcYzSm4nnzzI152M/view) · [video](https://youtu.be/iioTUwr95e0)
 - **2026** — *[LannaBench](https://n-sanitdee.github.io/northern-thai-llm-site/)* — ongoing project evaluating how well large language models understand the Northern Thai (Lanna) dialect; funded by the UTCC Seed Research Fund as SaWatDiJao (principal investigator)
 - **2026** — *AI-Assisted English Learning and Critical Evaluation of AI-Generated Information* — ethics-approved, task-based study of university students' use of generative AI in language learning (UTCC, principal investigator)
