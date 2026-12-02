@@ -29,12 +29,12 @@ I now teach at the Faculty of Humanities, University of the Thai Chamber of Comm
 ## 🔬 Selected Projects
 
 - **In preparation** — *Passive voice and agency in media discourse on the Russo-Ukrainian War* — journal article developed from my M.A. thesis
-- **Nov 2026** — *A Corpus-Based Analysis of Thai LGBTQ+ Colloquials through Construction Grammar* — oral presentation, ICSAS 2026, National Chengchi University, Taipei, 14 Nov 2026
+- **Nov 2026** — *A Corpus-Based Analysis of Thai LGBTQ+ Colloquials through Construction Grammar* — oral presentation, ICSAS 2026, National Chengchi University, Taipei, 15 Nov 2026 · [book of abstracts](https://sites.google.com/view/icsas2026/program/book-of-abstracts) · [slides](https://drive.google.com/file/d/15x8ZE75QPCyFqyoHqcYzSm4nnzzI152M/view) · [video](https://youtu.be/iioTUwr95e0)
 - **2026** — *[LannaBench](https://n-sanitdee.github.io/northern-thai-llm-site/)* — ongoing project evaluating how well large language models understand the Northern Thai (Lanna) dialect; funded by the UTCC Seed Research Fund as SaWatDiJao (principal investigator)
 - **2026** — *AI-Assisted English Learning and Critical Evaluation of AI-Generated Information* — ethics-approved, task-based study of university students' use of generative AI in language learning (UTCC, principal investigator)
 - **2026** — *[World News & Views](https://n-sanitdee.github.io/world-news/)* — student-led English news circle in the EPIC department, UTCC (chair)
 - **2026** — *[Hiw Whee Concordancer](https://github.com/n-sanitdee/hiw-whee-concordancer)* — open-source construction concordancer for retrieving constructional patterns from segmented Thai corpora
-- **2026** — *[Thai LGBTQ+ Colloquials Through the Lens of Construction Grammar](https://drive.google.com/file/d/1Woc2m6xQxkPEvawhHQJNCBxq081yx3Yo/view?usp=sharing)* — [SocAntNet#25](https://sites.google.com/mahidol.ac.th/socantnetwork2569/home), Mahidol University
+- **2026** — *[Thai LGBTQ+ Colloquials Through the Lens of Construction Grammar](https://drive.google.com/file/d/1Woc2m6xQxkPEvawhHQJNCBxq081yx3Yo/view?usp=sharing)* — [SocAntNet#25](https://sites.google.com/mahidol.ac.th/socantnetwork2569/home), Mahidol University · [proceedings, p. 672](https://drive.google.com/file/d/1CI3og669Vjfy1D1dc5X0TIubdiNug9Xm/view)
 - **2024** — Enhancing German–English spoken language translation models
 - **2024** — Helsinki Digital Humanities Hackathon (DHH24)
 - **2023** — Machine translation mastery: OpenNMT-py, attention, beam search, multilingual adaptation
